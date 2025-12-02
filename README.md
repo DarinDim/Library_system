@@ -73,4 +73,7 @@ Library
   - `loanBook(isbn, memberId, start, due)` — създава Loan (върща false при грешка)
   - `returnBook(isbn, memberId)` — маркира заем като върнат
   - `findByAuthor(authorName)`, `findByTitle(titlePart)`
+
   - `to_string()` — обобщена информация (брой книги, членове, активни заеми)
+
+<img width="894" height="389" alt="image" src="https://github.com/user-attachments/assets/080665b2-18fd-4d5e-b719-70a02dabf36d" />
